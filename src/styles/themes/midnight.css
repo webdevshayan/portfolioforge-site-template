@@ -1,0 +1,14 @@
+/* Theme: midnight (dark) — same token set as clean (ARCHITECTURE §8). */
+[data-theme="midnight"] {
+  --bg: #0b0f14;
+  --surface: #131a22;
+  --surface-2: #1b242f;
+  --ink: #e8edf2;
+  --ink-muted: #93a1b0;
+  --accent: #58a6ff;
+  --accent-ink: #0b0f14;
+  --border: #27313d;
+  --radius: 10px;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", monospace;
+}

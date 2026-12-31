@@ -1,0 +1,16 @@
+/* Theme: clean (light, default) — token set per ARCHITECTURE §8.
+   :root doubles as the fallback for any unknown/missing data-theme. */
+:root,
+[data-theme="clean"] {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f0f0ef;
+  --ink: #111111;
+  --ink-muted: #5f5f5c;
+  --accent: #0969da;
+  --accent-ink: #ffffff;
+  --border: #e4e4e1;
+  --radius: 10px;
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", monospace;
+}

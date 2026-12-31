@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Theme token definitions (ARCHITECTURE §8). clean.css is imported first:
+   its :root block is the default palette; the other themes override via
+   [data-theme] attribute selectors (same specificity, later in cascade). */
+@import "../styles/themes/clean.css";
+@import "../styles/themes/midnight.css";
+@import "../styles/themes/paper.css";
+
+/* Tailwind v4 bridge: token values are inlined into utilities, so
+   bg-bg/text-ink/etc. always resolve the live --bg/--ink values — switching
+   data-theme re-skins with zero layout shift. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-border: var(--border);
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

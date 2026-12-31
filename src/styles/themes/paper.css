@@ -1,0 +1,15 @@
+/* Theme: paper (warm serif) — same token set as clean (ARCHITECTURE §8).
+   The warm-serif character comes through --font-sans being a serif stack. */
+[data-theme="paper"] {
+  --bg: #f7f1e5;
+  --surface: #fffdf7;
+  --surface-2: #efe6d4;
+  --ink: #2b2114;
+  --ink-muted: #6f6250;
+  --accent: #8a4b2a;
+  --accent-ink: #fffdf7;
+  --border: #e3d8c2;
+  --radius: 6px;
+  --font-sans: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  --font-mono: ui-monospace, "SFMono-Regular", monospace;
+}
