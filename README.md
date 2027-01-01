@@ -68,3 +68,11 @@ src/lib/*-schema.mjs      generated standalone schemas for fetch-data.mjs
 scripts/fetch-data.mjs    build-time data injection
 vercel.json               Next.js framework preset
 ```
+
+## Author
+
+Shayan Ali (webdevshayan@gmail.com)
+
+## License
+
+MIT
